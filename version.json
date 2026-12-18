@@ -1,8 +1,8 @@
 {
-    "version": "1.3.23",
-    "build_time": 1797558410,
+    "version": "1.3.24",
+    "build_time": 1797560947,
     "channel": "v2",
-    "message": "Sua loi khoi tao giao dien sau dang nhap (control_page QMenu/QAction)",
+    "message": "Fix PC GameClientJS early crash and OpenGL diagnostic, copy UserDefault.xml, and clarify login-lock log",
     "runtime_pack": {
         "runtime_id": "e5bf9e3426bb75e4e90e8a9e",
         "min_runtime_id": "e5bf9e3426bb75e4e90e8a9e",
@@ -31,7 +31,7 @@
         "_internal/scripts/core/auth_gui.pyd": "e056def78be7cd693cb3d1f8340ddec7",
         "_internal/scripts/core/bot_consts.pyd": "c16867584189b901ab71faa9b4e5baed",
         "_internal/scripts/core/bot_core.pyd": "78040e240e6c8481b7b99bbd195695ff",
-        "_internal/scripts/core/bot_device.pyd": "b2c2be106cbd0d28b4e9095cb0f0a96b",
+        "_internal/scripts/core/bot_device.pyd": "652f27344903cdd8875b5c96cefb4c29",
         "_internal/scripts/core/bot_friend_shop.pyd": "1ea938e5e59e23bb0101e35579b27230",
         "_internal/scripts/core/bot_nav.pyd": "32c5d4aa5e47199bf4b26a8b8e43c5e6",
         "_internal/scripts/core/bot_plant.pyd": "811e3ae2e7e8c4c90327150dca1f6a8b",
@@ -113,7 +113,7 @@
         "_internal/scripts/gui/main_window.pyd": "4e07b4488a35d0649148d3efb72a7772",
         "_internal/scripts/gui/pages/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
         "_internal/scripts/gui/pages/account_page.pyd": "d14f7a0ee4bb924a5559f5b6283c611e",
-        "_internal/scripts/gui/pages/control_page.pyd": "08aba0848b31497fd018848ea8cb6242",
+        "_internal/scripts/gui/pages/control_page.pyd": "151d54ec9c9035da5c12cb40abce574e",
         "_internal/scripts/gui/pages/custom_page.pyd": "a21364d2bbf4bd9c33993123a789cb90",
         "_internal/scripts/gui/pages/home_page.pyd": "9616b6d73627432c33a7744ea31c552f",
         "_internal/scripts/gui/pages/notify_page.pyd": "7cfcca34f54fe428defdc38df69d930e",
@@ -239,7 +239,7 @@
         "background.jpg": "d832273555cf2e3513c69cb6a3f52e22",
         "kvtm_pc_controller.pyd": "0c466bf7aab72964fb812bf4f2607f32",
         "logo-tool.ico": "1483ba8ed9ca0f5a4939d7935c5ccc01",
-        "multi_tab_manager.pyd": "939848fbad62647441f63fe66dccd136",
+        "multi_tab_manager.pyd": "1274ca7093b4b9ed125846f6635da599",
         "pc_arrange_ui.pyd": "54ab2feeefb3aa38d233d6126b064f29",
         "pc_ws_bridge.pyd": "c9a90f5ddcd87cc3542f4c8cd1ae276e",
         "pic/0.png": "6168c9a508375a1f989a7459e536c599",
@@ -869,7 +869,7 @@
         "_internal/scripts/core/auth_gui.pyd": "5e71ecc0f1809928a859242651748656ebf56fb4c1d46cce19a7c114555675aa",
         "_internal/scripts/core/bot_consts.pyd": "c58c07696cc1e9e52741aaf43c110f35d7c78b95208c1ebd3fc24ea2a76c5bfc",
         "_internal/scripts/core/bot_core.pyd": "edb6c2f94988e259050872b9e07c3fe2db6a6270f4b4f45eb97faffb6d21f42d",
-        "_internal/scripts/core/bot_device.pyd": "f5281fe593e0817407282bb905146094c7f472a9ced8b68912a2fe57f9a66d58",
+        "_internal/scripts/core/bot_device.pyd": "bc17246109ace4161e5fd9a60d28482da730f39d55e58d25a1af61e760f9f1b8",
         "_internal/scripts/core/bot_friend_shop.pyd": "e6a40e35a8639de9db0881500db46d3615c2db9c477dc20c0df4a5ced823d8f1",
         "_internal/scripts/core/bot_nav.pyd": "b577c897397ae3055e191c9cbc050a5198c31785ee70d9cd0978f8fa7779bff3",
         "_internal/scripts/core/bot_plant.pyd": "6fc79c3a1c1a7db6d4fcb7af5c8b13fb8f5a29b1598d7b192e744a3ada7f4822",
@@ -951,7 +951,7 @@
         "_internal/scripts/gui/main_window.pyd": "885e41db59561591fba76297faa0e4d57f8801855a291c6b8384aebc97efc072",
         "_internal/scripts/gui/pages/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
         "_internal/scripts/gui/pages/account_page.pyd": "559f923bc2f20adf0e2cefe8d2b8abf45e6b19465475914f368aab1db27d03a5",
-        "_internal/scripts/gui/pages/control_page.pyd": "f48d1c74c33bb718aa065dbdb1c7027acf226c4d6fa9baeb9a35e556149f9b91",
+        "_internal/scripts/gui/pages/control_page.pyd": "ec8696f6bd0bc54f2b4d2a8ed3d1d1c4399cf019d3bac18b9ce565e307887b92",
         "_internal/scripts/gui/pages/custom_page.pyd": "d188c70196cb9ca17e42a112c24a2bebe5e8cf98a3c6b7fd2745ae754d7a924c",
         "_internal/scripts/gui/pages/home_page.pyd": "196012043a6d060b2bb39c91732cedd699e96960a6ea0eea08693d4bbd10c180",
         "_internal/scripts/gui/pages/notify_page.pyd": "2909d1392b950957d8d55415825276f4eb4468e7bfcff4f53b927cfb8993062b",
@@ -1077,7 +1077,7 @@
         "background.jpg": "62bd5ba5bd5ce15cd56defc0b25fa1b3e8c7ce368a907941fec666f4873e78d9",
         "kvtm_pc_controller.pyd": "c2c222c373ae2ef983ac7c37fbf2e79a920297858bca339a359c38f54d8e2971",
         "logo-tool.ico": "fa68af5e9a2a9d1553d5d3f6b1a7975e61354610a8204c3f3eec6b82f9a2758c",
-        "multi_tab_manager.pyd": "cbb7146ce9a3a234fbb0ae0f2d298404355110b1bb4a104f2f0bdc5e6fb51818",
+        "multi_tab_manager.pyd": "92103fd36257b1fd64831b2267aeda259b8676234a0caa277fe2e45cfedb201a",
         "pc_arrange_ui.pyd": "e3df631762cc0bdba06385cfab2a007cccc4b43fa22bea0555a71a152d883100",
         "pc_ws_bridge.pyd": "07079ce6d1359165f2fa7ba7818c4523c703d73e2cfc7cd89dd4c48c07c05a37",
         "pic/0.png": "45f64f371be5a647c5faa6fcd3837461815f5bbedcc18819c2be1a4e31787c8f",
@@ -1693,5 +1693,5 @@
         "pic/yes_ban_tom.png": "007bd95fe6c29155e4f11a3ffa3aa551dd1319b48811ffb1589e96d71f3bed48",
         "sync_agent_pc.pyd": "9968c8c616571503f0c90a8cc03734fd0b5eab8598fa191e403f0c350f5a32d4"
     },
-    "release_sig": "648e92fc3dccc0f92e0dd66fe0e645800a5f04408a07a6d134ba03da6df8c154a35bd840499d44a36c5c41876ea534f93374cc36d2cbbd08986a402fc636d107"
+    "release_sig": "05c1408ad6ce7003872e2a61dacdaa82e2da541d1782ce6b5079646378675f3fe2973561e41b51138fd9e12f7b344ac6d99510796b3c1e324e7193fefe2d460c"
 }
