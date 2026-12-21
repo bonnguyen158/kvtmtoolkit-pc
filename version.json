@@ -1,21 +1,21 @@
 {
     "version": "1.4.0",
-    "build_time": 1797814834,
+    "build_time": 1797821637,
     "channel": "v2",
     "message": "Cap nhat KVTM Toolkit PC v1.4.0",
     "runtime_pack": {
-        "runtime_id": "a8a0553b75012e5fbfbab238",
-        "min_runtime_id": "a8a0553b75012e5fbfbab238",
-        "release_tag": "runtime-a8a0553b75012e5fbfbab238-316284435eb6",
+        "runtime_id": "7f72ca1eb8e207f651d534ce",
+        "min_runtime_id": "7f72ca1eb8e207f651d534ce",
+        "release_tag": "runtime-7f72ca1eb8e207f651d534ce-442bbba5414d",
         "exe_name": "KVTM Toolkit.exe",
         "updater_name": "KVTMTOOLKIT_Updater.exe",
-        "updater_url": "https://github.com/bonnguyen158/kvtmtoolkit-pc/releases/download/runtime-a8a0553b75012e5fbfbab238-316284435eb6/KVTMTOOLKIT_Updater.exe",
-        "updater_sha256": "ffedacb3cf967fc531416eebbf425434eb1c457fa3b95d14d6ae56e35110d643",
-        "updater_size": 14575550,
-        "zip_filename": "KVTM_Runtime_a8a0553b75012e5fbfbab238_316284435eb6.zip",
-        "zip_url": "https://github.com/bonnguyen158/kvtmtoolkit-pc/releases/download/runtime-a8a0553b75012e5fbfbab238-316284435eb6/KVTM_Runtime_a8a0553b75012e5fbfbab238_316284435eb6.zip",
-        "zip_sha256": "316284435eb68febc80975cb67c78c85c33ae067ff2daa278695057532991183",
-        "zip_size": 219720319
+        "updater_url": "https://github.com/bonnguyen158/kvtmtoolkit-pc/releases/download/runtime-7f72ca1eb8e207f651d534ce-442bbba5414d/KVTMTOOLKIT_Updater.exe",
+        "updater_sha256": "aa761afce4839c586edcce4b94b86e504000dd405fd2fc862b4a92144701dd4d",
+        "updater_size": 14606694,
+        "zip_filename": "KVTM_Runtime_7f72ca1eb8e207f651d534ce_442bbba5414d.zip",
+        "zip_url": "https://github.com/bonnguyen158/kvtmtoolkit-pc/releases/download/runtime-7f72ca1eb8e207f651d534ce-442bbba5414d/KVTM_Runtime_7f72ca1eb8e207f651d534ce_442bbba5414d.zip",
+        "zip_sha256": "442bbba5414d1de3ed3c975c8704944cec85930ad7b0866f092d1e2979b4c601",
+        "zip_size": 219751062
     },
     "files": {
         "Launch-ZingPlay.ps1": "99ead817e89a98cb20fa40a001bf7bc4",
@@ -68,7 +68,7 @@
         "_internal/scripts/core/sys_utils.pyd": "5bb9945c1285ac022b51ee1cf4e59e6a",
         "_internal/scripts/core/thue_tom_manager.pyd": "05f1eef506a9e58e824b819488eb6d8f",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "d1beb4c0a7d80514b71207b16506175a",
-        "_internal/scripts/core/update_manager.pyd": "e3b3091f28c7f88be0b8104403a88bcf",
+        "_internal/scripts/core/update_manager.pyd": "85211c3ea804682308eb104634a837eb",
         "_internal/scripts/core/vong_quay_he_manager.pyd": "4765350a29c9a3b16ba2b418988ebdc1",
         "_internal/scripts/core/ws_catalog.pyd": "4eee2860ff1dbad18856069a14fff1d3",
         "_internal/scripts/core/ws_js_compact.pyd": "914ed38ae867489a7ed8d238666faabe",
@@ -920,7 +920,7 @@
         "_internal/scripts/core/sys_utils.pyd": "437716f858ae7ccad4fc69449dfc4b7925c1f5da3bf525d0c16850468a60fae9",
         "_internal/scripts/core/thue_tom_manager.pyd": "db006d95ed48a6d3fcad41df3d683ddf71fc91a4c6c5680e2d1ace7a4963f24d",
         "_internal/scripts/core/trong_cay_tu_van.pyd": "fa0a1c2b2e470d2640acbe4117740f5e912f6e6f196709e10af3d5c047139294",
-        "_internal/scripts/core/update_manager.pyd": "cfaf5ed8c8785fb9b6759743448aaa9d2b392aa26431d6d7daa0cf0001e1691b",
+        "_internal/scripts/core/update_manager.pyd": "adeadb952d24606f1dc29547d722c95cf5bcee2b9f480d98a9504057ec8c2af3",
         "_internal/scripts/core/vong_quay_he_manager.pyd": "78a8da3d166ab6b947612e17fb2b7e0ad18906d5363befa4fb7bd333c54811e6",
         "_internal/scripts/core/ws_catalog.pyd": "ddd403fcec53719a69bc0b59f0324c747d724d2d3800d385cabef3634cdf2648",
         "_internal/scripts/core/ws_js_compact.pyd": "6cbf81edde25602b713e6c5e854d923b40a27b9d2fa90f71887d0655ef5b182e",
@@ -1721,5 +1721,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "b358421faf2116758241d0617c9d4117d59023244a41388c19da5cabf34399a78ec134356a3e279ec70e477fc7bfb579582bf00635e5e0301d8e3fd2716ef806"
+    "release_sig": "e496f2bfc87b2ed4db6bfea6c61130e0392a8e4511ee063677cc181812f75a9771f284e22ad4e19bc1e88e924bcd4389d3b3781d46e905545fe4418355b4c50f"
 }
