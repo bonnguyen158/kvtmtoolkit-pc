@@ -1,6 +1,6 @@
 {
     "version": "1.4.0",
-    "build_time": 1797839588,
+    "build_time": 1797841084,
     "channel": "v2",
     "message": "Cap nhat KVTM Toolkit PC v1.4.0",
     "runtime_pack": {
@@ -114,7 +114,7 @@
         "_internal/scripts/gui/components/title_bar.pyd": "41cc188692c3eb75d59f6137956f78af",
         "_internal/scripts/gui/main_window.pyd": "a85aea7149c7f7160ee0971765410773",
         "_internal/scripts/gui/pages/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
-        "_internal/scripts/gui/pages/account_page.pyd": "e1fe01e03be80a10083eaf9471ef6f37",
+        "_internal/scripts/gui/pages/account_page.pyd": "bf32bcfc7b0fc8b9333ae2f7c8f78670",
         "_internal/scripts/gui/pages/control_page.pyd": "c9b52634d8af92d778b31ed10eaf998f",
         "_internal/scripts/gui/pages/control_page_pc_mixin.pyd": "c7d7c5182ac850cb3a77bcaebfd7a798",
         "_internal/scripts/gui/pages/custom_page.pyd": "7be07eaa65ae567de9a9ab003ce24f8b",
@@ -966,7 +966,7 @@
         "_internal/scripts/gui/components/title_bar.pyd": "7b323f6d00ca5b5a06e017a9c2372b8e1f6aa261c1270721ba7c2a6b14eaf937",
         "_internal/scripts/gui/main_window.pyd": "0e16e1fb97247f36003b0fee805876981c10dd27bd5be4ff5aff78cd88ff9f7a",
         "_internal/scripts/gui/pages/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
-        "_internal/scripts/gui/pages/account_page.pyd": "57366ae97374ae743d592bb43064e3c9f8ebc9dc711746ba23b5f6cf71d378ee",
+        "_internal/scripts/gui/pages/account_page.pyd": "32235cbe9f8d36b8e2fa0c3dd9b4fa2b9233f4facd7246ca43fb3fa762dacf2f",
         "_internal/scripts/gui/pages/control_page.pyd": "1238f1a5a95c605cc3f5230cef2465c51ae1680aa55bd9c2322b501aa01120ab",
         "_internal/scripts/gui/pages/control_page_pc_mixin.pyd": "c7dfc005354ff64469718aaeb2eb6a48230e7b97f53e40d09ce3bbb5f21a2f12",
         "_internal/scripts/gui/pages/custom_page.pyd": "f5df6c50ceeac264f0fcfc1e77f6df9bde109e64dae657f044a8b30252f5950a",
@@ -1721,5 +1721,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "cace287a60ab1a2645b6f4ef94e8615a8d12c9c918b8b920ac01adca367396dd5c09710cf3ad077e0724c1d14faa8b88dee40a8d84d5c0bac3ec07b179f2430b"
+    "release_sig": "6e68b3f67b3fd27c8db01788d74acdece65b751a14c4cce0a0ef5f93598bb090b5838dbcfe59180a5efaa7f6fe039b8deaf4b46769c584f525a4941ba432a501"
 }
