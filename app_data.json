@@ -1,0 +1,95 @@
+{
+    "banners": {
+        "default": "action:open_recharge",
+        "banner1600x550.jpg": "action:switch_page:support"
+    },
+    "notifications": [
+        {
+            "id": "1794224810811",
+            "date": "09/11/2026",
+            "title": "Tối ưu và thêm kịch bản mới",
+            "preview": "Tối ưu và thêm kịch bản mới",
+            "content": "Thêm kịch bản mới:\n   - 8 Vải XL, 4 Trà HH, 4 Nước HTáo (Mua NChanh)\n   - 9 Trà HH (Mua Hồng Sấy) \n   - 4 Trà HH, 8 Nước HH và 9 Vải XL ( Mua NChanh)\n\nTối ưu: Sản xuất, trồng cây và Bán sản phẩm",
+            "is_new": true
+        },
+        {
+            "id": "1",
+            "date": "19/08/2026",
+            "title": "Chào mừng bạn đến với Auto KVTM",
+            "preview": "Phần mềm đang được cập nhật các tính năng mới liên tục...",
+            "content": "Phần mềm đang được cập nhật các tính năng mới liên tục. Nếu gặp lỗi vui lòng liên hệ Admin.",
+            "is_new": true
+        }
+    ],
+    "contacts": {
+        "zalo": "https://zalo.me/g/gnqc55uqrtjahyl9d1sy",
+        "facebook": "https://www.facebook.com/TMStore1703"
+    },
+    "prices": {
+        "1d": 10,
+        "1m": 99,
+        "6m": 299,
+        "1y": 365,
+        "forever": 699,
+        "vip_full": 720,
+        "combo_forever_vip": 1299
+    },
+    "pricing_packages": [
+        {
+            "id": "1d",
+            "name": "Gói 1 Ngày",
+            "type": "days",
+            "days": 1,
+            "price": 10,
+            "badge": ""
+        },
+        {
+            "id": "1m",
+            "name": "Gói 1 Tháng",
+            "type": "days",
+            "days": 30,
+            "price": 99,
+            "badge": "Phổ biến"
+        },
+        {
+            "id": "6m",
+            "name": "Gói 6 Tháng",
+            "type": "days",
+            "days": 180,
+            "price": 299,
+            "badge": "Tiết kiệm"
+        },
+        {
+            "id": "1y",
+            "name": "Gói 1 Năm",
+            "type": "days",
+            "days": 365,
+            "price": 365,
+            "badge": "Ưu đãi"
+        },
+        {
+            "id": "forever",
+            "name": "Gói Vĩnh Viễn",
+            "type": "forever",
+            "days": 36500,
+            "price": 699,
+            "badge": "Trọn đời"
+        },
+        {
+            "id": "vip_full",
+            "name": "Full Kịch Bản",
+            "type": "vip",
+            "days": 0,
+            "price": 720,
+            "badge": "Full Kịch Bản"
+        },
+        {
+            "id": "combo_forever_vip",
+            "name": "Vĩnh Viễn + Full Kịch Bản",
+            "type": "combo",
+            "days": 36500,
+            "price": 1299,
+            "badge": "Combo VIP"
+        }
+    ]
+}
