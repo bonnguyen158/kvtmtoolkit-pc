@@ -1,8 +1,8 @@
 {
     "version": "1.4.1",
-    "build_time": 1798029778,
+    "build_time": 1798031392,
     "channel": "v2",
-    "message": "Cập nhật v1.4.1:\\n- Kịch bản Săn hộp quà Noel (Sự kiện 2027): đi một mạch hết danh sách bạn và tự dừng khi đủ trần ngày.\\n- Tương tác Zalo Nông Hội: tối ưu Keep-Alive 25s chống rớt tin & chống dừng oan listener, tự bỏ qua tin tag kèm người khác.\\n- Xả tồn kho (Tự động & Độc lập): thêm chế độ chờ (Giữ game tại nhà chính chạy tác vụ nền/Zalo, Tắt Tab game khi chờ).\\n- Giao diện: sửa lỗi popup Xem Log hiển thị lệch acc đang chọn và nâng độ tương phản khung lưu ý trang Cập nhật.",
+    "message": "Cập nhật v1.4.1:\\n- Kịch bản Săn hộp quà Noel (Sự kiện 2027): đi một mạch hết danh sách bạn và tự dừng khi đủ trần ngày.\\n- Tương tác Zalo Nông Hội: tối ưu Keep-Alive 25s chống rớt tin & chống dừng oan listener, tự bỏ qua tin tag kèm người khác, cho phép xóa tự do theo mã trên bảng (bảo vệ Đúc Chậu chưa thông báo).\\n- Xả tồn kho (Tự động & Độc lập): thêm chế độ chờ (Giữ game tại nhà chính chạy tác vụ nền/Zalo, Tắt Tab game khi chờ).\\n- Giao diện: sửa lỗi popup Xem Log hiển thị lệch acc đang chọn và nâng độ tương phản khung lưu ý trang Cập nhật.",
     "runtime_pack": {
         "runtime_id": "4dc71bd9beb2b11477ffc650",
         "min_runtime_id": "4dc71bd9beb2b11477ffc650",
@@ -59,8 +59,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "35b63f3390c10dd397fb75a060e3c7a6",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "c00331628624a05e13ecb31ad5fabe60",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "7f3111da8264d1dc63284e3045ff0cb6",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "f0c4cdc13399d75a993b30a7e660252d",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "f01347d1a7edb845d602f9a97c6655b2",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "c30fd9ff27ea8336cb1efb041dbbec78",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "c23e13edf196d4c2f106c47535d87ac5",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "26632564835415067fcb609b9f7d3878",
         "_internal/scripts/core/private_scripts_manager.pyd": "8f38e3f8416b6214c2fb56056ce8b35e",
         "_internal/scripts/core/ram_agent_manager.pyd": "c00fb5f3693d1456ff847da43b0715a6",
@@ -914,8 +914,8 @@
         "_internal/scripts/core/main_bootstrap.pyd": "536e1814d223c1653056e8b0e05f484f80f688af49244b5018c08bb4a8484f91",
         "_internal/scripts/core/mua_vat_pham_lien_kho_manager.pyd": "57abb815ab6c666b4c358367f107c7e710a6c45027b3ec9a0d5b43961ec3fbd8",
         "_internal/scripts/core/nang_cap_chau_manager.pyd": "a39ba8a0b45966b3ece0fbcf5fea411f378e239684c720f2e527b39b20130d6b",
-        "_internal/scripts/core/nong_hoi_manager.pyd": "f6523800feb301a7ccd4026e7a838305578b9ec3a70baba50b6a2fbb4ba8f5ea",
-        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "bf6d4bcc4ba247d6b2f7c061c7cb11036d32535d3e6a3af8f10ab50e871fbcda",
+        "_internal/scripts/core/nong_hoi_manager.pyd": "3a75658bb14f424d1b2a05d8e292414e1a99ef42c72a6453a87e049bed9a33cb",
+        "_internal/scripts/core/nong_hoi_zalo_interactive.pyd": "a5ccf642873fe79a047aec96f444e73d7b9936d9ccd2f36c533b748ca3dde0c8",
         "_internal/scripts/core/nong_hoi_zalo_notifier.pyd": "f0a66068e1e6096387501a8090925a4acf9a873aa3d79a06ae3a64c23a2a12c4",
         "_internal/scripts/core/private_scripts_manager.pyd": "23973365e9f9a863ad81096116a59f33ae3694b870cf3ef56f7ce762c2fcaf74",
         "_internal/scripts/core/ram_agent_manager.pyd": "04188a8245d032fa1032b6430119adca9e67a7c45cb300ef0d16f6f882c31796",
@@ -1727,5 +1727,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "04ca8e61a5339088f831208660105980014e02168964db4bc347370166fa470546393fbe544f1df75473f6cf82dce437b129adb7fddd798b02d4ba44ba0fed08"
+    "release_sig": "63310a8830f08c55276d78a5e0022b960d78d95000ca69d83c689bf2176b88afb4307074793de3ba542666f474817f92922cc8cf524a7d32b8bb06029fbb7905"
 }
