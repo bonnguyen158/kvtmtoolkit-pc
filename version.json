@@ -1,6 +1,6 @@
 {
     "version": "1.4.1",
-    "build_time": 1798009532,
+    "build_time": 1798010027,
     "channel": "v2",
     "message": "Thêm kịch bản Săn hộp quà Noel",
     "runtime_pack": {
@@ -101,7 +101,7 @@
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "f66046972fae50670a7e824f13980dc4",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "bfbf6f4d2e308ae58488b2e6f8be7f29",
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "5f9b1d5a5cf9001a93b054a4bf527f70",
-        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "41b6c6f1960f6c59d558997b7428b9ac",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "8959101619b0290905f118e1afd2864d",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "42dbb124dd0775e305961d93bdda851f",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "8b72f2f823619fd60c42b08a719756c9",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "783de56e1c8a76f09408119a2532357a",
@@ -956,7 +956,7 @@
         "_internal/scripts/gui/components/config_modal_dialogs_picker.pyd": "96236d766ea9a6da9947462a8a0b8e0c4d62b0d01b9167db2a429e77e1a36142",
         "_internal/scripts/gui/components/config_modal_dialogs_shop.pyd": "d6381ea0bde08cc2dbc09952ac49aa9a3e0f3b2db6861a094c67e776babdcd47",
         "_internal/scripts/gui/components/config_modal_farm_panels.pyd": "612c1a4c8c30a27990c89353e5b4e2b86fcf969fe033e40df93e0a107e839ae9",
-        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "09e97f51c14e03969a9fe6fbcd4e78e0e3d30a26bae36882a2b66a98bc2742ba",
+        "_internal/scripts/gui/components/config_modal_guild_panels.pyd": "e94d2c32c6eec8fbe0486bb2cad2a8c59eba72dd78e8ef129d2d38ec028ec05a",
         "_internal/scripts/gui/components/config_modal_shared.pyd": "17df04f17c8dda9c436728d6fc5515d1816111e930f03af1f009ab2d43dd0164",
         "_internal/scripts/gui/components/config_modal_trade_panels.pyd": "983f88940a9bab5262f4f8fb6b99ec9ec38e47c25a2dc5e3861ccb2a1132b02b",
         "_internal/scripts/gui/components/custom_settings_modal.pyd": "ec84d53a91a8eba0e899bf7c432bc13f8ae15358ff85734571a72d8f383a27cd",
@@ -1727,5 +1727,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "ba7d77c1b0bf8dcfe3223dc65aa20bd05bd60c15d9aa4f3320ea09d8f56721123d718b52a02b140dd35c34a9d2d936cab3ce72e873953187d21b3bf9ea20480b"
+    "release_sig": "8342f8bcc51ee0e556c7870bdacf91e8c304014a4e99f643cb5c4c7f250ab3a9f7235e90a967820240a6b5d9dcd20bce6db8f957c49052ca81b4f106bcb63400"
 }
