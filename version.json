@@ -1,6 +1,6 @@
 {
     "version": "1.4.4",
-    "build_time": 1798106740,
+    "build_time": 1798107090,
     "channel": "v2",
     "message": "Nâng cấp Bot tương tác Zalo Nông Hội:\n- Hỗ trợ FOSTA AI trả lời tự nhiên theo bảng nhiệm vụ (tự dự phòng cục bộ khi hết quota)\n- Hỗ trợ lọc nhiệm vụ theo trạng thái chờ hồi / đang hồi / sẵn sàng",
     "runtime_pack": {
@@ -1741,5 +1741,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "5eda9a237199550975c756455ba183d9f90d16302c9d9afce1db79a8c8fdd88d20fcb6b3484f8639a4ce69ae42148f45ca8132dc5c32ca3f14d2ad7b0e2a7d03"
+    "release_sig": "37868e7798a4d97ce9657299760ce0851eb7c87575f1ccf6418c28a7c57bbb64844013ff3fb8812eb4dceeeb662add45b9de10ed73ab1f942de9914544602b0e"
 }
