@@ -1,6 +1,6 @@
 {
     "version": "1.4.3",
-    "build_time": 1798091650,
+    "build_time": 1798093222,
     "channel": "v2",
     "message": "Thêm các kịch bản:\n- 9 Dừa Sấy\n- 9 Hấu Sấy\n- 9 Nước Dừa (Tầng 1-3)\n- 9 Trà Sấy (Tầng 1-5)\n- 9 Sinh Tố Mít (Tầng 3-5)\n- 9 Mít Sấy (Tầng 2-5)\n- 6 Oải Hương Sấy + 6 Nước Chanh",
     "runtime_pack": {
@@ -113,7 +113,7 @@
         "_internal/scripts/gui/components/recharge_dialog.pyd": "15e9dc776bf8603b6728a56f737aec9e",
         "_internal/scripts/gui/components/renew_dialog.pyd": "31d59ba0aabc9bdeb0265e867d8d52a9",
         "_internal/scripts/gui/components/script_detail_dialog.pyd": "01f315784870ecf8178f00a307066f46",
-        "_internal/scripts/gui/components/sidebar.pyd": "cb3b14f7682658dedcdadfc76589c81f",
+        "_internal/scripts/gui/components/sidebar.pyd": "37d64c5368e5e7ab93918ccfe77488c1",
         "_internal/scripts/gui/components/title_bar.pyd": "41cc188692c3eb75d59f6137956f78af",
         "_internal/scripts/gui/main_window.pyd": "a85aea7149c7f7160ee0971765410773",
         "_internal/scripts/gui/pages/__init__.py": "cbd61d0f2dc2ed227541c8119499463e",
@@ -975,7 +975,7 @@
         "_internal/scripts/gui/components/recharge_dialog.pyd": "c50d3dd221281a2c1c9183d09d458d5749117264063d8c8e1494256c843a0f79",
         "_internal/scripts/gui/components/renew_dialog.pyd": "e86f57f557129a189546dd6176824fa01169eb8da1777ec1921f9bb73906275e",
         "_internal/scripts/gui/components/script_detail_dialog.pyd": "473db6b7bbb2fa264980e1c924f5c8d2aa5fda8386be45a64ab3b44b94967d1f",
-        "_internal/scripts/gui/components/sidebar.pyd": "5747bf165616229f3fa7708b8e8836c1d185ddb15f920349e3aa27cecf5b32e2",
+        "_internal/scripts/gui/components/sidebar.pyd": "2a8251424d8cfb0735fa3bd2ab23577bd13ac70d9f97f1ffa506387d003ddbbd",
         "_internal/scripts/gui/components/title_bar.pyd": "7b323f6d00ca5b5a06e017a9c2372b8e1f6aa261c1270721ba7c2a6b14eaf937",
         "_internal/scripts/gui/main_window.pyd": "0e16e1fb97247f36003b0fee805876981c10dd27bd5be4ff5aff78cd88ff9f7a",
         "_internal/scripts/gui/pages/__init__.py": "65ceefdc983812869a9bb6845cc69e3989fb4e1c171404798bb5a97485faaf2a",
@@ -1741,5 +1741,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "05fa1d194b1f0353cd5045fdac5089c1ba28774e6debeb922b4c310d8f4e0e4358e60d8b7115bdafbe72e1ccaf51b361118b75ae62d92a27fe513891d303be02"
+    "release_sig": "a44c7cdffd538fdc7c767a0e29d0b2965ccc142f6e93bd1e2fd4d2a1d9dfb86251ef882c15e8648564a1318d149ba994102c6b02b87fca505a0fe7bfbf4dcb06"
 }
