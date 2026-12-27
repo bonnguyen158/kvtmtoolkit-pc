@@ -1,6 +1,6 @@
 {
     "version": "1.4.5",
-    "build_time": 1798346324,
+    "build_time": 1798362757,
     "channel": "v2",
     "message": "Thêm các kịch bản:\n- 9 Sinh Tố Xoài (Không trồng cây)\n- 9 Nước Nho (Không trồng cây)\n- 9 Nước Việt Quất (Không trồng cây)\n- 9 Nước Dâu (Không trồng cây)\n- 9 Thơm Sấy (Không trồng cây)\n- 9 Xoài Sấy (Không trồng cây)\n- 9 Lài Sấy (Không trồng cây)\n- 9 Cúc Sấy (Không trồng cây)\n- 9 Hạt Sen (Không trồng cây)\n- 9 Nho Sấy (Không trồng cây)\n- 9 Hạt Hướng Dương (Không trồng cây)\n- 9 Việt Quất Sấy (Không trồng cây)",
     "runtime_pack": {
@@ -152,9 +152,9 @@
         "_internal/scripts/mua_ncchanh_ban_sx_vai_xl.pyd": "eda183df746d038ffde7531c976f62c5",
         "_internal/scripts/mua_nctao_friend_sx_vai_vang.pyd": "ba44a162aa14055d32d7e5b195e87912",
         "_internal/scripts/mua_vat_pham_lien_kho.pyd": "9ae14605c2f8958f3ff7e8a2b420cbf4",
-        "_internal/scripts/muanctao_ban_sx_tra_tao_v3.pyd": "3c3a97b0bc917ae487c3c78c83ce85c4",
-        "_internal/scripts/muanctao_friend_sx_tra_tao.pyd": "ec26ba89c1a2fca35c591eeb014585e1",
-        "_internal/scripts/muantao_ban_sx_ttao_540tra.pyd": "dfbca4499110b812f1b42ad9b6000a9f",
+        "_internal/scripts/muanctao_ban_sx_tra_tao_v3.pyd": "4456685b732c315034652c4c4d79134e",
+        "_internal/scripts/muanctao_friend_sx_tra_tao.pyd": "2e0415c4464c10c8ce1bd4ec8818011f",
+        "_internal/scripts/muantao_ban_sx_ttao_540tra.pyd": "547efd95909a3674c54333de55aa6af5",
         "_internal/scripts/nang_cap_chau.pyd": "51ff91955968e62ab25ff775c6ca9e09",
         "_internal/scripts/nchanh9_oaisay8.pyd": "b80823a8ea94ebc96f6c6e9059a5ed0d",
         "_internal/scripts/nchanh9_tdchanh9.pyd": "bc931c1d5241619d669dc58e454d317e",
@@ -196,8 +196,8 @@
         "_internal/scripts/tra_hh4_nhh8.pyd": "e0afd5e76e0141d10a63bbbb18b5815b",
         "_internal/scripts/tra_say_8.pyd": "0b2a9ca331716d17412649d6eeef50ea",
         "_internal/scripts/tra_say_9_t15.pyd": "5df4d7c7a44141953fee86be4e8327bb",
-        "_internal/scripts/tra_tao_doi_chau.pyd": "2a4b61e92748b31f6b493be9e900ff65",
-        "_internal/scripts/tra_tao_doi_chau_540tra.pyd": "3e62b4fe62aadbc69c82f98cc28fe867",
+        "_internal/scripts/tra_tao_doi_chau.pyd": "deb8eb63a3244d22642c60c4582510cc",
+        "_internal/scripts/tra_tao_doi_chau_540tra.pyd": "bebc7499bee2e312c4f05af8dd6a18ba",
         "_internal/scripts/trada9_nhau9.pyd": "8d9237a6f219d439c677f75cbc8bbc7f",
         "_internal/scripts/trahh4_nhh8_muahh.pyd": "2dff8e2b27ce1fe3d19b9ba28f99ca2f",
         "_internal/scripts/trahh9_nhh18.pyd": "d80fec85fff45f33b7b11bd697b7d736",
@@ -1027,9 +1027,9 @@
         "_internal/scripts/mua_ncchanh_ban_sx_vai_xl.pyd": "d8d33dc54a6bebc9c62105139f67eab2c2e3ea4be2f00f68a79fc89287a1b74b",
         "_internal/scripts/mua_nctao_friend_sx_vai_vang.pyd": "4d5cebe495d4c70cfe6c20d949aade06abb4f1d5b0fea1a3fff6c6d9f82d5d07",
         "_internal/scripts/mua_vat_pham_lien_kho.pyd": "120be255e23cc7104327fc2338963abaca354f26933c3777e968cd2d39ac88d7",
-        "_internal/scripts/muanctao_ban_sx_tra_tao_v3.pyd": "d109197d73b04b74258c053677125001648a74096ba8fa5ab73b6f89e23908d2",
-        "_internal/scripts/muanctao_friend_sx_tra_tao.pyd": "d76ae2bb6c72af5c7be1f3ca9c10927ce6ad58096359c33255669028476c39dd",
-        "_internal/scripts/muantao_ban_sx_ttao_540tra.pyd": "a7ed618797cd03a8cf9117bea54857447346464003349a67b89aea545412b18d",
+        "_internal/scripts/muanctao_ban_sx_tra_tao_v3.pyd": "b778756a62e51ffc9375dc289040929471731ec1087d2474e6519b93d3c4f48f",
+        "_internal/scripts/muanctao_friend_sx_tra_tao.pyd": "f72539cd3865bd8a1bac11891a8507c9503bafdf1e0e082a4957c9e51284b894",
+        "_internal/scripts/muantao_ban_sx_ttao_540tra.pyd": "429e1def33643745438ca57796007f4825dd8ba91b3428c98d209f57ab4a2e83",
         "_internal/scripts/nang_cap_chau.pyd": "70963705380543eed53de7b8992a55921669459094158393ad02355734060049",
         "_internal/scripts/nchanh9_oaisay8.pyd": "3a48eff4ecfb5c79bdcb90adec8d144f2ba2ba42fc8acc2691711fc67cc9fdc8",
         "_internal/scripts/nchanh9_tdchanh9.pyd": "5300f4b93b1892efeaaf2b8255b96e4fdc3d5d95c7cdd0908242f178715f936d",
@@ -1071,8 +1071,8 @@
         "_internal/scripts/tra_hh4_nhh8.pyd": "16de4c45938020a72aab8f9fc4f755cd3355c7d672eca7d069abef9cd691d722",
         "_internal/scripts/tra_say_8.pyd": "ebc72b40497e28285ea7b4566ac3e23773dd347057026a602fba3fb481f096cc",
         "_internal/scripts/tra_say_9_t15.pyd": "43c6aa548b251ac9d9b941085f1c80a116201eddf810badcf7227cf784dd5b83",
-        "_internal/scripts/tra_tao_doi_chau.pyd": "f2b703e85a17cc8b803aa148b0284b7ea34508f68e8cd12817526059d58aff65",
-        "_internal/scripts/tra_tao_doi_chau_540tra.pyd": "cf7cf78d65df210d3cfe3dd3b577abc3229e641eafbe6c6c7659b0b1fb618797",
+        "_internal/scripts/tra_tao_doi_chau.pyd": "6d506ddfb9f6c26fffbf2c5d350514e728197456ea6a623930e3516ae0ee8478",
+        "_internal/scripts/tra_tao_doi_chau_540tra.pyd": "294b4063c0da92ede5a9f245590929be3293437a85d31db6f5a26baef85b60a3",
         "_internal/scripts/trada9_nhau9.pyd": "31b5b240e85247318c46943d88da1f6902207a7050b3c3e5cfa559f6d5d1c516",
         "_internal/scripts/trahh4_nhh8_muahh.pyd": "4ebd2a54a7357a524c20bcb0c37fdce02f1b689e332f730800f61f82ddca8025",
         "_internal/scripts/trahh9_nhh18.pyd": "ff4cd568805c6d17826526d3fe87165333af38aba53bb4a02a008daa6a4539ed",
@@ -1767,5 +1767,5 @@
         "radio.png": "522b8fd4c49d00bf0a1cca5f59df4fea1e59cc8495f1f6d9beeab846c3873e7b",
         "sync_agent_pc.pyd": "9e8c302a664880cd7245f2f98f6e907e80dda66f861d8d799e0407c403d1517b"
     },
-    "release_sig": "574c6385e7c3a6540e2b88867d4a99e18074c3e2256b5f5155aa6d096884712520fb4ed27232c45427f6a51b537fc67421b4099053fbaecb4a1d90abe515750d"
+    "release_sig": "894702b38e57e68b81492b39f579e902872969e95a63d2639c49a6883cf4a72e754802ac960b4bb6cdb14f29b9e91d15ea29c30bf867c1be51485cb24018960a"
 }
